@@ -28,7 +28,12 @@ AI tools to transcribe the spoken word from any audio file are around. They can 
 - Helps content creators discover podcasts that are relevant for their work more easily
 
 
-## For the Slide
+## For the Presentation
+First draft Loom Video Text
+- What if someone tells you that you will have the chance to do an Interview with Max Versappen next week?
+- We have the Solution to find all Interviews, Podcasts, or any spoken Sound bite recorded by Red Bull. You can easily find them and if it’s not in your language they can be translated for you automatically.
+- So YOU can get the most private thoughts and feelings from Max besides all the public chit-chat to be in front of all the other interviewers out there
+
 Our idea in one sentence:
 - Enable AI-assisted workflow to collect, transcribe, translate, summarize and tag audio-only content to gain insights for discovery, editorial use and to leverage produced audio whenever needed.
 
