@@ -31,12 +31,12 @@ AI tools to transcribe the spoken word from any audio file are around. They can 
 
 
 ## For the Presentation
-# Welcome
+### Welcome
 - What if someone tells you that you will have the chance to do an Interview with Max Verstappen next week?
 - We have the Solution to find all Interviews, Podcasts, or any spoken Sound bite recorded by Red Bull. You can easily find them and if it’s not in your language they can be translated for you automatically.
 - So YOU can get the most private thoughts and feelings from Max besides all the public chit-chat to be in front of all the other interviewers out there
 
-# Let's start the Demo
+### Let's start the Demo
 
 On the landing page: 
 - you get a search field for the list of available content. 
@@ -53,13 +53,13 @@ But you can also select parts of the audio, set boundaries in the text, and add 
 
 When you open your basked you can edit your collections, clear them or Export the Soundbites for further use cases
 
-# Thanks that's Red Bull Podcast Insights  
+### Thanks that's Red Bull Podcast Insights  
 
 
-# Our idea in one sentence:
+## Our idea in one sentence:
 - Enable AI-assisted workflow to collect, transcribe, translate, summarize and tag audio-only content to gain insights for discovery, editorial use and to leverage produced audio whenever needed.
 
-# Why does it matter to Red Bull?
+## Why does it matter to Red Bull?
 - Red Bull is producing Podcasts and podcasters out there who are taking interviews with our athletes or talk about our Events, but other than with video we are not able to re-purpose this content with the World of Red Bull
 
 
