@@ -41,3 +41,11 @@ Our idea in one sentence:
 
 Why does it matter to Red Bull?
 - Red Bull is producing Podcasts and podcasters out there who are taking interviews with our athletes or talk about our Events, but other than with Video we are not able to re-purpose this content with the World of Red Bull
+
+
+## And the Future?
+- Within Red Bull we drive success by not blindly interacting with our (potential) customers, but by engaging in well-informed decision-making to create the content you want, the Events with reach, or the partners in Athletes, Artists, or SOLs that best present our core values.
+- But this is only possible with data - the knowledge of how well we perform. 
+- So why do we not (yet) know how much reach our audio content creates?
+
+With a solution like this, we could be able to "crawl" through online podcasts or radio interviews worldwide to actively look for Red Bull mentions and how these interact with potential cunsumers
