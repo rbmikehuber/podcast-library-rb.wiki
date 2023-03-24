@@ -17,7 +17,7 @@ allowing you to move back-and-forth between written text and spoken words.
 - You can quickly get a good impression of what the podcast is about
 - Go directly to the part of the podcast that contains the parts interesting to you
   - Crop the podcast to only this interesting part
-
+- Helps content creators discover podcasts that are relevant for their work more easily
 
 
 ## For the Slide
