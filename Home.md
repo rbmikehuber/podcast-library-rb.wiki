@@ -10,6 +10,9 @@ Find who was mentioned, find out what the podcast is about
 ## What did we learn?
 Powerful AI tools...
 
+AI transcription tools can determine the exact time a word was spoken,
+allowing you to move back-and-forth between written text and spoken words.
+
 ## Why should you be interested?
 - You can quickly get a good impression of what the podcast is about
 - Go directly to the part of the podcast that contains the parts interesting to you
