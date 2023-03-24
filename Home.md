@@ -8,10 +8,12 @@ Find who was mentioned, find out what the podcast is about
 ...
 
 ## What did we learn?
-Powerful AI tools...
+Powerful AI tools are out there and are rather easy to integrate. Like: GCPs Speech to Text, OpenAIs Whispers, or the solutions by Azure and other SaaS solutions as well as everybody already leveraging pre-trained language models for specific use cases. In addition to the core idea of transcribing, a lot of other toolings can help with the language, the content, and the discovery of meta information.
 
 AI transcription tools can determine the exact time a word was spoken,
 allowing you to move back-and-forth between written text and spoken words.
+
+With models existing and ready-to-use the value you want to generate from an integration like this, is NOT in the AI model integrated, but the idea you want to give Red Bull an advantage with: "looking beyond transcribing and leverage the chance to interactively connect the audio with the text and the Red Bull Universe
 
 ## What AI does for us
 AI tools to transcribe the spoken word from any audio file are around. They can be generic or specific - e.g. for phone calls, or a specific dialect - and are very powerful and accurate already. But, transcribing is not the only AI-assisted part of our workflow:
