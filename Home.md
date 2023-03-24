@@ -13,6 +13,14 @@ Powerful AI tools...
 AI transcription tools can determine the exact time a word was spoken,
 allowing you to move back-and-forth between written text and spoken words.
 
+## What AI does for us
+AI tools to transcribe the spoken word from any audio file are around. They can be generic or specific - e.g. for phone calls, or a specific dialect - and are very powerful and accurate already. But, transcribing is not the only AI-assisted part of our workflow:
+- NLP can be used to redact personal information or "bad-mouthing"
+- AI can translate text to whatever language you want
+- AI can summarize the transcription of ou long podcast
+- AI used to do sentiment analysis, audio/text segmentation
+- AI used to search for specific Red Bull tags in your transcribed audio
+
 ## Why should you be interested?
 - You can quickly get a good impression of what the podcast is about
 - Go directly to the part of the podcast that contains the parts interesting to you
