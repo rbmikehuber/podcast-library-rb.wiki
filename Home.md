@@ -19,7 +19,7 @@ Powerful AI tools...
 
 ## For the Slide
 Our idea in one sentence:
-Enable AI-assisted workflow to collect, transcribe, translate, summarize and tag audio-only content to gain insights for discovery, editorial use and to leverage produced audio whenever needed.
+- Enable AI-assisted workflow to collect, transcribe, translate, summarize and tag audio-only content to gain insights for discovery, editorial use and to leverage produced audio whenever needed.
 
 Why does it matter to Red Bull?
-Red Bull is producing Podcasts and podcasters out there who are taking interviews with our athletes or talk about our Events, but other than with Video we are not able to re-purpose this content with the World of Red Bull
+- Red Bull is producing Podcasts and podcasters out there who are taking interviews with our athletes or talk about our Events, but other than with Video we are not able to re-purpose this content with the World of Red Bull
